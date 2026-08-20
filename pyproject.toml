@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "prompt-refiner"
+version = "1.0.0"
+description = "Thin prompt-refinement CLI powered by Antigravity"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Arpan Gupta" }]
+keywords = ["prompt", "ai", "antigravity", "cli", "prompt-refiner"]
+
+dependencies = []
+
+[project.scripts]
+prompt-refiner = "pr.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-dir]
+"" = "src"
